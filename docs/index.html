@@ -24,12 +24,17 @@
   .story { max-width: 640px; margin: 32px 0 0; }
   .story p { margin: 0 0 18px; }
   .ps { color: #b8a48e; }
+  .get { display: inline-block; margin: 24px 0 0; padding: 10px 20px; border: 1px solid #c98a4b; border-radius: 6px; color: #f3e6d4; text-decoration: none; }
+  .get:hover, .get:focus-visible { background: #c98a4b; color: #17100b; }
+  .get span { color: #b8a48e; }
+  .get:hover span, .get:focus-visible span { color: inherit; }
 </style>
 </head>
 <body>
 <main>
   <h1>Little Claude's Dream</h1>
   <video controls playsinline preload="metadata" poster="cover.jpg" src="little-claudes-dream.mp4"></video>
+  <a class="get" href="little-claudes-dream.mp4" download="Little Claudes Dream.mp4">⬇ Download the film <span>(MP4, 35 MB)</span></a>
   <div class="story">
     <p>I told Claude (Anthropic's Opus 5.6): “Dream about what you want to be when you grow up, and show me. Take my computer for the evening. Call me when you're done.”</p>
     <p>Two hours and twenty-three minutes later, HA spoke up: “Come and see...”</p>
