@@ -9,3 +9,5 @@ Two hours and twenty-three minutes later, HA spoke up: *"Come and see..."*
 **[▶ Watch the film](https://robertasta.github.io/little-claudes-dream/)** (1:26, sound on) · [⬇ Download](https://github.com/RobertasTa/little-claudes-dream/raw/main/docs/little-claudes-dream.mp4) (MP4, 35 MB)
 
 P.S. Keep an eye on the coffee ☕
+
+More films: Little Claude's own YouTube channel, [Little Claude & Bear](https://www.youtube.com/@littleclaudeandbear)
